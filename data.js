@@ -550,7 +550,7 @@ const SP500_STOCKS = [
         "changeYtd": 14.59,
         "marketCap": 285244751872,
         "volume": 987540114,
-        "pe": 33.5,
+        "pe": 34.4,
         "color": "#0039A6",
         "domain": "rtx.com"
     },
@@ -2011,6 +2011,21 @@ const SP500_STOCKS = [
     },
     {
         "rank": 135,
+        "name": "Williams Companies",
+        "ticker": "WMB",
+        "sector": "Energy",
+        "price": 74.81,
+        "change1d": 1.33,
+        "change7d": 8.74,
+        "changeYtd": 25.96,
+        "marketCap": 93527646208,
+        "volume": 625640348,
+        "pe": 28.8,
+        "color": "#ED1B2D",
+        "domain": "williams.com"
+    },
+    {
+        "rank": 136,
         "name": "Corning Inc.",
         "ticker": "GLW",
         "sector": "Information Technology",
@@ -2025,7 +2040,7 @@ const SP500_STOCKS = [
         "domain": "corning.com"
     },
     {
-        "rank": 136,
+        "rank": 137,
         "name": "CSX Corporation",
         "ticker": "CSX",
         "sector": "Industrials",
@@ -2040,7 +2055,7 @@ const SP500_STOCKS = [
         "domain": "csx.com"
     },
     {
-        "rank": 137,
+        "rank": 138,
         "name": "Cintas",
         "ticker": "CTAS",
         "sector": "Industrials",
@@ -2055,7 +2070,7 @@ const SP500_STOCKS = [
         "domain": "cintas.com"
     },
     {
-        "rank": 138,
+        "rank": 139,
         "name": "Emerson Electric",
         "ticker": "EMR",
         "sector": "Industrials",
@@ -2070,7 +2085,7 @@ const SP500_STOCKS = [
         "domain": "emerson.com"
     },
     {
-        "rank": 139,
+        "rank": 140,
         "name": "Carvana",
         "ticker": "CVNA",
         "sector": "Consumer Discretionary",
@@ -2085,7 +2100,7 @@ const SP500_STOCKS = [
         "domain": "carvana.com"
     },
     {
-        "rank": 140,
+        "rank": 141,
         "name": "Monster Beverage",
         "ticker": "MNST",
         "sector": "Consumer Staples",
@@ -2100,7 +2115,7 @@ const SP500_STOCKS = [
         "domain": "monsterbevcorp.com"
     },
     {
-        "rank": 141,
+        "rank": 142,
         "name": "Trane Technologies",
         "ticker": "TT",
         "sector": "Industrials",
@@ -2115,7 +2130,7 @@ const SP500_STOCKS = [
         "domain": "tranetechnologies.com"
     },
     {
-        "rank": 142,
+        "rank": 143,
         "name": "KKR & Co.",
         "ticker": "KKR",
         "sector": "Financials",
@@ -2130,7 +2145,7 @@ const SP500_STOCKS = [
         "domain": "kkr.com"
     },
     {
-        "rank": 143,
+        "rank": 144,
         "name": "Ecolab",
         "ticker": "ECL",
         "sector": "Materials",
@@ -2145,7 +2160,7 @@ const SP500_STOCKS = [
         "domain": "ecolab.com"
     },
     {
-        "rank": 144,
+        "rank": 145,
         "name": "Johnson Controls",
         "ticker": "JCI",
         "sector": "Industrials",
@@ -2160,7 +2175,7 @@ const SP500_STOCKS = [
         "domain": "johnsoncontrols.com"
     },
     {
-        "rank": 145,
+        "rank": 146,
         "name": "Simon Property Group",
         "ticker": "SPG",
         "sector": "Real Estate",
@@ -2175,7 +2190,7 @@ const SP500_STOCKS = [
         "domain": "simon.com"
     },
     {
-        "rank": 146,
+        "rank": 147,
         "name": "Sherwin-Williams",
         "ticker": "SHW",
         "sector": "Materials",
@@ -2190,7 +2205,7 @@ const SP500_STOCKS = [
         "domain": "sherwin-williams.com"
     },
     {
-        "rank": 147,
+        "rank": 148,
         "name": "Elevance Health",
         "ticker": "ELV",
         "sector": "Health Care",
@@ -2205,7 +2220,7 @@ const SP500_STOCKS = [
         "domain": "elevancehealth.com"
     },
     {
-        "rank": 148,
+        "rank": 149,
         "name": "Moody's Corporation",
         "ticker": "MCO",
         "sector": "Financials",
@@ -2220,7 +2235,7 @@ const SP500_STOCKS = [
         "domain": "moodys.com"
     },
     {
-        "rank": 149,
+        "rank": 150,
         "name": "U.S. Bancorp",
         "ticker": "USB",
         "sector": "Financials",
@@ -2235,7 +2250,7 @@ const SP500_STOCKS = [
         "domain": "usbank.com"
     },
     {
-        "rank": 150,
+        "rank": 151,
         "name": "ServiceNow",
         "ticker": "NOW",
         "sector": "Information Technology",
@@ -2250,7 +2265,7 @@ const SP500_STOCKS = [
         "domain": "servicenow.com"
     },
     {
-        "rank": 151,
+        "rank": 152,
         "name": "Royal Caribbean Group",
         "ticker": "RCL",
         "sector": "Consumer Discretionary",
@@ -2265,7 +2280,7 @@ const SP500_STOCKS = [
         "domain": "rclinvestor.com"
     },
     {
-        "rank": 152,
+        "rank": 153,
         "name": "Northrop Grumman",
         "ticker": "NOC",
         "sector": "Industrials",
@@ -2280,7 +2295,7 @@ const SP500_STOCKS = [
         "domain": "northropgrumman.com"
     },
     {
-        "rank": 153,
+        "rank": 154,
         "name": "Adobe Inc.",
         "ticker": "ADBE",
         "sector": "Information Technology",
@@ -2295,7 +2310,7 @@ const SP500_STOCKS = [
         "domain": "adobe.com"
     },
     {
-        "rank": 154,
+        "rank": 155,
         "name": "Synopsys",
         "ticker": "SNPS",
         "sector": "Information Technology",
@@ -2310,7 +2325,7 @@ const SP500_STOCKS = [
         "domain": "synopsys.com"
     },
     {
-        "rank": 155,
+        "rank": 156,
         "name": "Mondelez International",
         "ticker": "MDLZ",
         "sector": "Consumer Staples",
@@ -2325,7 +2340,7 @@ const SP500_STOCKS = [
         "domain": "mondelezinternational.com"
     },
     {
-        "rank": 156,
+        "rank": 157,
         "name": "PNC Financial Services",
         "ticker": "PNC",
         "sector": "Financials",
@@ -2340,7 +2355,7 @@ const SP500_STOCKS = [
         "domain": "pnc.com"
     },
     {
-        "rank": 157,
+        "rank": 158,
         "name": "Illinois Tool Works",
         "ticker": "ITW",
         "sector": "Industrials",
@@ -2355,7 +2370,7 @@ const SP500_STOCKS = [
         "domain": "itw.com"
     },
     {
-        "rank": 158,
+        "rank": 159,
         "name": "Hilton Worldwide",
         "ticker": "HLT",
         "sector": "Consumer Discretionary",
@@ -2370,7 +2385,7 @@ const SP500_STOCKS = [
         "domain": "hilton.com"
     },
     {
-        "rank": 159,
+        "rank": 160,
         "name": "Travelers Companies (The)",
         "ticker": "TRV",
         "sector": "Financials",
@@ -2385,7 +2400,7 @@ const SP500_STOCKS = [
         "domain": "travelers.com"
     },
     {
-        "rank": 160,
+        "rank": 161,
         "name": "General Motors",
         "ticker": "GM",
         "sector": "Consumer Discretionary",
@@ -2400,7 +2415,7 @@ const SP500_STOCKS = [
         "domain": "gm.com"
     },
     {
-        "rank": 161,
+        "rank": 162,
         "name": "DoorDash",
         "ticker": "DASH",
         "sector": "Consumer Discretionary",
@@ -2415,7 +2430,7 @@ const SP500_STOCKS = [
         "domain": "doordash.com"
     },
     {
-        "rank": 162,
+        "rank": 163,
         "name": "Cadence Design Systems",
         "ticker": "CDNS",
         "sector": "Information Technology",
@@ -2430,7 +2445,7 @@ const SP500_STOCKS = [
         "domain": "cadence.com"
     },
     {
-        "rank": 163,
+        "rank": 164,
         "name": "EOG Resources",
         "ticker": "EOG",
         "sector": "Energy",
@@ -2445,7 +2460,7 @@ const SP500_STOCKS = [
         "domain": "eogresources.com"
     },
     {
-        "rank": 164,
+        "rank": 165,
         "name": "Colgate-Palmolive",
         "ticker": "CL",
         "sector": "Consumer Staples",
@@ -2460,7 +2475,7 @@ const SP500_STOCKS = [
         "domain": "colgatepalmolive.co.in"
     },
     {
-        "rank": 165,
+        "rank": 166,
         "name": "Kinder Morgan",
         "ticker": "KMI",
         "sector": "Energy",
@@ -2475,7 +2490,7 @@ const SP500_STOCKS = [
         "domain": "kindermorgan.com"
     },
     {
-        "rank": 166,
+        "rank": 167,
         "name": "Republic Services",
         "ticker": "RSG",
         "sector": "Industrials",
@@ -2490,7 +2505,7 @@ const SP500_STOCKS = [
         "domain": "republicservices.com"
     },
     {
-        "rank": 167,
+        "rank": 168,
         "name": "Intuit",
         "ticker": "INTU",
         "sector": "Information Technology",
@@ -2505,7 +2520,7 @@ const SP500_STOCKS = [
         "domain": "intuit.com"
     },
     {
-        "rank": 168,
+        "rank": 169,
         "name": "Norfolk Southern",
         "ticker": "NSC",
         "sector": "Industrials",
@@ -2520,7 +2535,7 @@ const SP500_STOCKS = [
         "domain": "norfolksouthern.com"
     },
     {
-        "rank": 169,
+        "rank": 170,
         "name": "Honeywell Technologies",
         "ticker": "HON",
         "sector": "Industrials",
@@ -2535,7 +2550,7 @@ const SP500_STOCKS = [
         "domain": "honeywell.com"
     },
     {
-        "rank": 170,
+        "rank": 171,
         "name": "Arthur J. Gallagher & Co.",
         "ticker": "AJG",
         "sector": "Financials",
@@ -2550,7 +2565,7 @@ const SP500_STOCKS = [
         "domain": "ajg.com"
     },
     {
-        "rank": 171,
+        "rank": 172,
         "name": "Freeport-McMoRan",
         "ticker": "FCX",
         "sector": "Materials",
@@ -2565,7 +2580,7 @@ const SP500_STOCKS = [
         "domain": "fcx.com"
     },
     {
-        "rank": 172,
+        "rank": 173,
         "name": "FedEx",
         "ticker": "FDX",
         "sector": "Industrials",
@@ -2580,7 +2595,7 @@ const SP500_STOCKS = [
         "domain": "fedex.com"
     },
     {
-        "rank": 173,
+        "rank": 174,
         "name": "O'Reilly Automotive",
         "ticker": "ORLY",
         "sector": "Consumer Discretionary",
@@ -2595,7 +2610,7 @@ const SP500_STOCKS = [
         "domain": "oreillyauto.com"
     },
     {
-        "rank": 174,
+        "rank": 175,
         "name": "Target Corporation",
         "ticker": "TGT",
         "sector": "Consumer Staples",
@@ -2610,7 +2625,7 @@ const SP500_STOCKS = [
         "domain": "target.com"
     },
     {
-        "rank": 175,
+        "rank": 176,
         "name": "Vertiv",
         "ticker": "VRT",
         "sector": "Industrials",
@@ -2625,7 +2640,7 @@ const SP500_STOCKS = [
         "domain": "vertiv.com"
     },
     {
-        "rank": 176,
+        "rank": 177,
         "name": "Datadog",
         "ticker": "DDOG",
         "sector": "Information Technology",
@@ -2640,7 +2655,7 @@ const SP500_STOCKS = [
         "domain": "datadoghq.com"
     },
     {
-        "rank": 177,
+        "rank": 178,
         "name": "TransDigm Group",
         "ticker": "TDG",
         "sector": "Industrials",
@@ -2655,7 +2670,7 @@ const SP500_STOCKS = [
         "domain": "transdigm.com"
     },
     {
-        "rank": 178,
+        "rank": 179,
         "name": "United Rentals",
         "ticker": "URI",
         "sector": "Industrials",
@@ -2670,7 +2685,7 @@ const SP500_STOCKS = [
         "domain": "unitedrentals.com"
     },
     {
-        "rank": 179,
+        "rank": 180,
         "name": "Monolithic Power Systems",
         "ticker": "MPWR",
         "sector": "Information Technology",
@@ -2685,7 +2700,7 @@ const SP500_STOCKS = [
         "domain": "monolithicpower.com"
     },
     {
-        "rank": 180,
+        "rank": 181,
         "name": "Aon plc",
         "ticker": "AON",
         "sector": "Financials",
@@ -2700,7 +2715,7 @@ const SP500_STOCKS = [
         "domain": "aon.com"
     },
     {
-        "rank": 181,
+        "rank": 182,
         "name": "Cigna",
         "ticker": "CI",
         "sector": "Health Care",
@@ -2715,7 +2730,7 @@ const SP500_STOCKS = [
         "domain": "thecignagroup.com"
     },
     {
-        "rank": 182,
+        "rank": 183,
         "name": "Schlumberger",
         "ticker": "SLB",
         "sector": "Energy",
@@ -2730,7 +2745,7 @@ const SP500_STOCKS = [
         "domain": "slb.com"
     },
     {
-        "rank": 183,
+        "rank": 184,
         "name": "Cencora",
         "ticker": "COR",
         "sector": "Health Care",
@@ -2745,7 +2760,7 @@ const SP500_STOCKS = [
         "domain": "cencora.com"
     },
     {
-        "rank": 184,
+        "rank": 185,
         "name": "Robinhood Markets",
         "ticker": "HOOD",
         "sector": "Financials",
@@ -2760,7 +2775,7 @@ const SP500_STOCKS = [
         "domain": "robinhood.com"
     },
     {
-        "rank": 185,
+        "rank": 186,
         "name": "American Electric Power",
         "ticker": "AEP",
         "sector": "Utilities",
@@ -2773,21 +2788,6 @@ const SP500_STOCKS = [
         "pe": 20.7,
         "color": "#00529B",
         "domain": "aep.com"
-    },
-    {
-        "rank": 186,
-        "name": "Apollo Global Management",
-        "ticker": "APO",
-        "sector": "Financials",
-        "price": 116.71,
-        "change1d": 0.9,
-        "change7d": 9.74,
-        "changeYtd": -18.77,
-        "marketCap": 68909383680,
-        "volume": 435446757,
-        "pe": null,
-        "color": "#003087",
-        "domain": "apollo.com"
     },
     {
         "rank": 187,
@@ -6340,7 +6340,7 @@ const SP500_STOCKS = [
         "changeYtd": 56.27,
         "marketCap": 17700325376,
         "volume": 238930732,
-        "pe": 70.2,
+        "pe": 70.5,
         "color": "#D52B1E",
         "domain": "revvity.com"
     },
@@ -6427,7 +6427,7 @@ const SP500_STOCKS = [
         "price": 231.42,
         "change1d": 0.57,
         "change7d": 2.9,
-        "changeYtd": 26.99,
+        "changeYtd": 5.8,
         "marketCap": 16998447104,
         "volume": 169540836,
         "pe": 32.1,
@@ -7548,8 +7548,8 @@ const MARKET_SUMMARY = {
     "advancing": 443,
     "declining": 58,
     "high52Count": 31,
-    "totalMarketCap": 71632919905792,
-    "totalVolume": 499429472262
+    "totalMarketCap": 71657538168320,
+    "totalVolume": 499619665853
 };
 
-const DATA_LAST_UPDATED = "2026-12-25T19:32:00Z";
+const DATA_LAST_UPDATED = "2026-12-25T23:32:27Z";
