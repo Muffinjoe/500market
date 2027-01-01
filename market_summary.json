@@ -1,20 +1,20 @@
 {
   "index": {
-    "price": 7256.72,
-    "change": -74.72,
-    "changePct": -1.02,
+    "price": 7265.61,
+    "change": -65.83,
+    "changePct": -0.9,
     "open": 7314.37,
     "high": 7322.6,
     "low": 7217.92,
     "high52": 7844.52,
     "low52": 6316.91,
-    "ytd": 5.81
+    "ytd": 5.94
   },
   "fearGreed": 0,
   "fearGreedLabel": "Extreme Fear",
-  "advancing": 52,
-  "declining": 449,
-  "high52Count": 12,
-  "totalMarketCap": 69972937575936,
-  "totalVolume": 478669228274
+  "advancing": 67,
+  "declining": 435,
+  "high52Count": 26,
+  "totalMarketCap": 70054020377600,
+  "totalVolume": 484246885755
 }
