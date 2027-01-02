@@ -7471,6 +7471,21 @@ const SP500_STOCKS = [
     },
     {
         "rank": 499,
+        "name": "Wynn Resorts",
+        "ticker": "WYNN",
+        "sector": "Consumer Discretionary",
+        "price": 78.59,
+        "change1d": -1.48,
+        "change7d": -1.34,
+        "changeYtd": -2.69,
+        "marketCap": 8059530752,
+        "volume": 154475475,
+        "pe": 22.2,
+        "color": "#FF9900",
+        "domain": "wynnresorts.com"
+    },
+    {
+        "rank": 500,
         "name": "A. O. Smith",
         "ticker": "AOS",
         "sector": "Industrials",
@@ -7485,7 +7500,7 @@ const SP500_STOCKS = [
         "domain": "aosmith.com"
     },
     {
-        "rank": 500,
+        "rank": 501,
         "name": "MGM Resorts",
         "ticker": "MGM",
         "sector": "Consumer Discretionary",
@@ -7500,7 +7515,7 @@ const SP500_STOCKS = [
         "domain": "mgmresorts.com"
     },
     {
-        "rank": 501,
+        "rank": 502,
         "name": "Norwegian Cruise Line Holdings",
         "ticker": "NCLH",
         "sector": "Consumer Discretionary",
@@ -7515,7 +7530,7 @@ const SP500_STOCKS = [
         "domain": "nclhltd.com"
     },
     {
-        "rank": 502,
+        "rank": 503,
         "name": "Aptiv",
         "ticker": "APTV",
         "sector": "Consumer Discretionary",
@@ -7546,10 +7561,10 @@ const MARKET_SUMMARY = {
     "fearGreed": 0,
     "fearGreedLabel": "Extreme Fear",
     "advancing": 59,
-    "declining": 441,
+    "declining": 442,
     "high52Count": 13,
-    "totalMarketCap": 70053054392832,
-    "totalVolume": 476812197528
+    "totalMarketCap": 70061113923584,
+    "totalVolume": 476966673003
 };
 
-const DATA_LAST_UPDATED = "2027-01-01T21:06:31Z";
+const DATA_LAST_UPDATED = "2027-01-02T02:07:02Z";
